@@ -1,16 +1,27 @@
-## Hi there 👋
+### Hi, I'm Juahn Kim
 
-<!--
-**Juka526/Juka526** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical AI tools that solve real problems.  
+Currently focused on shipping small, usable products with AI — from OCR-based tools to health data agents.
 
-Here are some ideas to get you started:
+### Featured Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Capomatic](https://github.com/Juka526/capomatic)**  
+AI-powered chord transposition tool for worship teams.  
+Upload a sheet music image → detect chords → transpose to any key.  
+Live: [capomatics.com](https://capomatics.com)
+
+**[Personal Trainer Chris](https://github.com/Juka526/personal-trainer-chris)**  
+AI personal trainer on Cloudflare Workers + D1.  
+Syncs with Apple Health & Samsung Health, tracks meals/workouts, and exposes MCP tools for Claude/ChatGPT.
+
+**[Central Vet Intake](https://github.com/Juka526/central-vet-intake)**  
+AI voice & text intake system for veterinary clinics.  
+Generates HPI/SOAP drafts from owner reports for vet review.  
+Demo: [central-vet-intake.pages.dev](https://central-vet-intake.pages.dev)
+
+
+### Tech
+
+`Python` · `TypeScript` · `Next.js` · `FastAPI` · `Cloudflare Workers` · `PaddleOCR` · `Supabase` · `Vercel`
+
+Building things that people actually use.
